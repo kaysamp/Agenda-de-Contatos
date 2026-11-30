@@ -12,3 +12,9 @@
 //   aniversariantesDoMes(contatos, mes)  quem faz aniversário no mês, do dia menor ao maior
 //
 // O que cada uma recebe e devolve, com exemplos, está no enunciado do Projeto 2.
+
+import { contatos } from ' Agenda-de-Contatos/src/data/contatos.js'
+
+export function nomesDosContatos(contatos) {
+    return [contatos.nome]
+}
