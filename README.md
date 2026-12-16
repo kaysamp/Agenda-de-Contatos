@@ -4,7 +4,7 @@ Projeto 2 do curso Programador Mobile. Uma agenda de contatos de celular: as reg
 (criar, descrever, buscar, ordenar, agrupar, adicionar, editar, remover e conferir contatos)
 são funções em JavaScript, com testes no Jest, e uma página web pronta usa essas funções.
  
-É possivel  adicionar, remover e alterar contatos, buscar contatos por nome, telefone e ordem alfabética. Você tambem pode ver os aniversariantes do mês. 
+É possível adicionar, remover, alterar contatos, buscar contatos por nome, telefone e ordem alfabética. Você também pode ver os aniversariantes do mês. 
 
 ## Como rodar
 
