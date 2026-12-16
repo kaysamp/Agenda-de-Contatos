@@ -27,5 +27,12 @@ export function descreverContato(contato) {
  return console.log(`${contato.nome}, ${contato.telefone}, ${grupo}`)
 }
 export function formatarAniversario(contato) {
- 
+ if (contato.aniversario === null) {
+  return 'sem data'
+ } else {
+   const dia= string(contato.aniversario.dia).padstart(2, 0)
+   const mes= string(contato.aniversario.mes).padstart(2, 0)
+   return `${dia}\\${mes}`
 }
+}
+
