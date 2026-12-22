@@ -13,7 +13,7 @@
 //
 // O que cada uma recebe e devolve, com exemplos, está no enunciado do Projeto 2.
 
-import { contatos } from "./data/contatos.js";
+
 import { inicial } from "./texto.js";
 
 export function nomesDosContatos(contatos) {
